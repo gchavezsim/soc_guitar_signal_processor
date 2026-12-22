@@ -2,7 +2,6 @@
 # Vivado VHDL Project
 # ==========================================
 
-# Vivado temporary & generated directories
 .Xil/
 *.cache/
 *.hw/
@@ -13,7 +12,6 @@
 *.srcs/sources_1/bd/*/ip/*/synth/
 *.srcs/sources_1/bd/*/ip/*/sim/
 
-# Vivado logs, journals, and reports
 *.log
 *.jou
 *.backup.log
@@ -24,26 +22,22 @@
 *.rpx
 *.dcp
 
-# Vivado temporary & backup files
 *.tmp
 *.bak
 *.backup
 *.dmp
 
-# Generated simulation files
 *.vcd
 *.wdb
 *.vpd
 xsim.dir/
 
-# Generated FPGA programming files
 *.bit
 *.bin
 *.ltx
 *.mcs
 *.prm
 
-# Editor & OS files
 *.swp
 *~
 .DS_Store
@@ -53,48 +47,24 @@ Thumbs.db
 # Vitis Unified IDE / Workspace
 # ==========================================
 
-# IDE workspace metadata, locks, and logs
-guitar_pedal_soc/.theia/
-guitar_pedal_soc/logs/
-guitar_pedal_soc/.lock
-guitar_pedal_soc/.peers.ini
-guitar_pedal_soc/.repo.yaml
-guitar_pedal_soc/.vitisWorkspace.json
+# Ignore everything inside guitar_pedal_soc except main.c
+guitar_pedal_soc/**
+!guitar_pedal_soc/**/
+!guitar_pedal_soc/main.c
+!guitar_pedal_soc/guitar_pedal_app/src/main.c
 
-# Generated BSP / CMake / driver trees
-**/zynq_fsbl_bsp/
-**/build_configs/
-**/CMakeFiles/
-**/libsrc/
-**/compile_commands.json
-
-# Build outputs & IDE metadata
+# Safety nets for build outputs & IDE metadata
+**/build/
+**/export/
+**/Debug/
+**/Release/
 _ide/
 .metadata/
 .rigel_lop/
 .analytics/
-**/build/
-**/Debug/
-**/Release/
 *.elf
 *.o
 *.d
 *.a
 *.su
 *.map
-
-# Keep Vitis component manifests & launch config
-!**/vitis-comp.json
-!**/vitis-workspace.json
-!**/launch.json
-!**/src/*.c
-!**/src/*.h
-!**/src/*.cpp
-!**/src/*.hpp
-!**/src/*.ld
-
-# ================================================
-# NOTE TO SELF: THESE ARE NEEDED TO RUN THE PROJECT
-# =================================================
-# Vivado: *.vhd, *.vhdl, *.v (wrappers), *.xpr, *.xdc, *.wcfg, ip_repo/, *.xsa, schematic.pdf
-# Vitis:  vitis-comp.json, launch.json, src/* (C/C++/linker scripts)
